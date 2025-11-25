@@ -19,7 +19,7 @@ class MyClient(discord.Client):
         if message.author == self.user:
             return
 
-        if message.content.startswith('$meme'):
+        if message.content.startswith('$sae'):
             await message.channel.send(get_meme())
 
 intents = discord.Intents.default()
